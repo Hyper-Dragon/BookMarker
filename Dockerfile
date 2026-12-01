@@ -11,7 +11,7 @@
 # =========================
 # Stage 1: build the .NET service
 # =========================
-FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 ARG TARGETARCH=amd64
 # Stamped into the assembly; surfaced at /health and /api/status.
 ARG MARKER_VERSION=1.10.2
